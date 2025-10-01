@@ -1,6 +1,6 @@
 ---
 title: "A Bounding Approach to Age–Period–Cohort Analysis: A Demonstration Using Public Crime Concerns in Germany"
-type: "working-papers"
+type: "article"
 author:  
   - name: Gordey Yastrebov
     url: https://iss-wiso.uni-koeln.de/de/institut/personen-a-z/y/dr-gordey-yastrebov
@@ -14,22 +14,22 @@ author:
     url: https://www.thomasleopold.eu/
     orcid: 0000-0001-5554-3254
     affiliation: University of Cologne, Germany
-year: "2024"
-publication: "SocArXiv"
+year: "2025"
+publication: "Journal of Quantitative Criminology"
 # doi: "https://doi.org/10.31235/osf.io/7t8ds_v2"
 # preprint: "https://doi.org/10.31235/osf.io/7t8ds_v2"
 toc: false
 categories:
   - APC Analysis
   - crime perceptions
-  - working paper
+  - quantitative methods
 ---
 
 [![](https://img.shields.io/badge/PDF-Preprint-darkgreen)](https://doi.org/10.31235/osf.io/7t8ds_v2)
 
 ## Citation (APA 7)
 
-> Yastrebov, G., Trinidad, A., & Leopold, T. (2024). Trends in Public Crime Concerns in Germany: A Bounding Analysis of Periodic Change. *SocArXiv*. <https://doi.org/10.31235/osf.io/7t8ds_v2>
+> Yastrebov, G., Trinidad, A., & Leopold, T. (Forthcoming). A Bounding Approach to Age–Period–Cohort Analysis: A Demonstration Using Public Crime Concerns in Germany. *Journal of Quantitative Criminology*.
 
 
 ## Abstract
