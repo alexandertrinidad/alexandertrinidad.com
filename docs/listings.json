@@ -2,6 +2,7 @@
   {
     "listing": "/publications.html",
     "items": [
+      "/publications/articles/yastrebov2025.html",
       "/publications/articles/vozmediano2025.html",
       "/publications/articles/cea2025.html",
       "/publications/articles/trinidad2025.html",
@@ -17,8 +18,7 @@
       "/publications/articles/trinidad2014.html",
       "/publications/working-papers/trinidad2025_marteache.html",
       "/publications/working-papers/trinidad2025.html",
-      "/publications/working-papers/Aczel2025.html",
-      "/publications/working-papers/yastrebov2024.html"
+      "/publications/working-papers/Aczel2025.html"
     ]
   }
 ]
