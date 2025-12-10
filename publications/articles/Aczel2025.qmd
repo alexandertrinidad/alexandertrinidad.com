@@ -1,6 +1,6 @@
 ---
 title: "Investigating the analytical robustness of the social and behavioural sciences"
-type: "working-papers"
+type: "article"
 author:  
   - name: Balazs Aczel
     url: https://metasciencelab.elte.hu/members/balazs-aczel/
@@ -10,6 +10,7 @@ author:
   - name: Alex Trinidad
     url: https://www.alexandertrinidad.com 
     orcid: 0000-0002-0762-5367
+    affiliation: University of Cologne, Germany
   - name: et al.
 
 year: "2025"
@@ -21,11 +22,12 @@ toc: false
 categories:
   - meta-science 
   - multi-analyst
-  - working paper
+  - robustness
 ---
 
-<!-- ## Citation (APA 7) -->
+## Citation (APA 7)
 
+> Aczel et al. (in press). Investigating the analytical robustness of the social and behavioural sciences. *Nature*
 
 
 <!-- ## Abstract -->
