@@ -27,15 +27,15 @@ about:
 ::: {#hero-heading}
 
 ## About me
-I am a researcher and lecturer interested in the spatial and temporal dynamics of antisocial behavior, crime perceptions, and public opinion. Using computational social science methods and research synthesis techniques, I analyze how crime and social attitudes evolve across contexts while promoting Open Science practices to enhance transparency and reproducibility.
+I am a researcher associate and lecturer at the Department of Sociology and Social Psychology [(DSS)](https://dss.uni-koeln.de/en) at the University of Cologne. My research focuses on metascience, the spatial and temporal dynamics of antisocial behaviour, and perceptions of antisocial behaviour and crime, with particular attention to their impact on the community and individual psychological wellbeing. Using computational social science and research synthesis methods, I analyse how crime and social attitudes evolve across contexts and time while promoting Open Science practices to enhance transparency and reproducibility.
 
-In my teaching, I provide students with methodological tools to study crime patterns, research synthesis methods, and criminological theory. I emphasize the use of R for data analysis and advocate for Open Science values to foster rigorous and collaborative research.
+In my teaching, I provide students with methodological tools for studying crime patterns, research synthesis, and theory development, with an emphasis on R for data analysis and Open Science practices to support rigorous, collaborative research.
 
 ## Recent Experience
 
 **University of Cologne** | Cologne, Germany
 
-*Postdoctoral Researcher & Lecturer* | Oct 2021 - present
+*Researcher Associate & Lecturer* | Oct 2021 - present
 
 **Netherlands Institute for the Study of Crime and Law Enforcement (NSCR)** 
 **& University of the Basque Country**  | Amsterdam, The Netherlands

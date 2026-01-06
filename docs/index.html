@@ -141,11 +141,6 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content" id="quarto-document-content">
-
-
-
-
 <div class="quarto-about-jolla">
   <img src="profile.png" class="about-image
   round " style="height: 15em; width: 15em;">
@@ -155,9 +150,13 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <div class="quarto-title-meta">
   </div>
-</header><div id="hero-heading">
-<p>I am a postdoctoral researcher and lecturer at the Department of Sociology and Social Psychology <a href="https://dss.uni-koeln.de/en">(DSS)</a> at the University of Cologne. At the <a href="https://dss.uni-koeln.de/en/department/professors/methods-of-empirical-social-research-prof-dr-thomas-leopold">Chair of Methods of Empirical Social Research</a>, I explore the complexities of social behavior through theory-based and data-driven insights. I am also a research fellow at the Crime Events in Context research group at the Netherlands Institute for the Study of Crime and Law Enforcement <a href="https://nscr.nl/en/">(NSCR)</a> and at the Applied Criminology and Environmental Psychology <a href="https://www.ehu.eus/en/web/dms/equipo">(Crim-Ap)</a>.</p>
-</div> 
+</header><main class="content" id="quarto-document-content">
+<!-- ::: {#hero-heading} -->
+<!-- I am a postdoctoral researcher and lecturer at the Department of Sociology and Social Psychology [(DSS)](https://dss.uni-koeln.de/en) at the University of Cologne. At the [Chair of Methods of Empirical Social Research](https://dss.uni-koeln.de/en/department/professors/methods-of-empirical-social-research-prof-dr-thomas-leopold), I explore the complexities of social behavior through theory-based and data-driven insights. I am also a research fellow at the Crime Events in Context research group at the Netherlands Institute for the Study of Crime and Law Enforcement [(NSCR)](https://nscr.nl/en/) and at the Applied Criminology and Environmental Psychology [(Crim-Ap)](https://www.ehu.eus/en/web/dms/equipo). -->
+<!-- ::: -->
+
+
+</main> 
   <hr class="about-sep">
    <div class="about-links">
   <a href="https://bsky.app/profile/alextrinidad.bsky.social" class="about-link" rel="" target="">
@@ -183,12 +182,7 @@ ul.task-list li input[type="checkbox"] {
   </a>
 </div>
 </div>
-
-
-
-
-
-</main> <!-- /main -->
+ <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {
@@ -274,7 +268,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   }
     var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
     var mailtoRegex = new RegExp(/^mailto:/);
-      var filterRegex = new RegExp("https:\/\/www\.alexandertrinidad\.com");
+      var filterRegex = new RegExp('/' + window.location.host + '/');
     var isInternal = (href) => {
         return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
     }
