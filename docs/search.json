@@ -287,18 +287,11 @@
     "text": "Abstract\nTranslating criminological theory into empirical tests requires explicit assumptions, clearly defined estimands, and transparent analytical decisions. This study revisits the association between low self-control and rule adherence by applying a multiverse analytical framework to nationally representative panel data on adherence to COVID-19 regulations in Germany. Using specification curve analysis, we assess whether the relationship between lower self-control and reduced adherence remains consistent across a wide range of theoretically defensible modelling choices. The results indicate a robust association, although effect sizes vary substantially depending on how low self-control is operationalised, while the inclusion of covariates has comparatively little impact. These findings demonstrate that ambiguity in theoretical interpretation, unclear estimands, and researcher degrees of freedom can meaningfully shape empirical conclusions. We argue that multiverse approaches provide a structured way to enhance transparency and improve the credibility and reproducibility of criminological research by making analytical decisions more visible and interpretable."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Welcome!",
-    "section": "",
-    "text": "I am a postdoctoral researcher and lecturer at the Department of Sociology and Social Psychology (DSS) at the University of Cologne. At the Chair of Methods of Empirical Social Research, I explore the complexities of social behavior through theory-based and data-driven insights. I am also a research fellow at the Crime Events in Context research group at the Netherlands Institute for the Study of Crime and Law Enforcement (NSCR) and at the Applied Criminology and Environmental Psychology (Crim-Ap)."
-  },
-  {
     "objectID": "about.html",
     "href": "about.html",
     "title": "Alex Trinidad",
     "section": "",
-    "text": "I am a researcher associate and lecturer at the Department of Sociology and Social Psychology (DSS) at the University of Cologne. My research focuses on metascience, the spatial and temporal dynamics of antisocial behaviour, and perceptions of antisocial behaviour and crime, with particular attention to their impact on the community and individual psychological wellbeing. Using computational social science and research synthesis methods, I analyse how crime and social attitudes evolve across contexts and time while promoting Open Science practices to enhance transparency and reproducibility.\nIn my teaching, I provide students with methodological tools for studying crime patterns, research synthesis, and theory development, with an emphasis on R for data analysis and Open Science practices to support rigorous, collaborative research.\n\n\n\nUniversity of Cologne | Cologne, Germany\nResearcher Associate & Lecturer | Oct 2021 - present\nNetherlands Institute for the Study of Crime and Law Enforcement (NSCR) & University of the Basque Country | Amsterdam, The Netherlands\nPostdoctoral Researcher | Jan 2020 - Sep 2021\n\n\n\nUniversity of the Basque Country | Donostia, Spain\nPh.D. in Psychology | Oct 2019\nUniversity of Santiago de Compostela | Santiago de Compostela, Spain\nM.Sc. in Psychology | Jun 2015\nUniversity of the Basque Country | Donostia, Spain\nB.Sc. in Psychology | Jul 2013"
+    "text": "I am a researcher associate and lecturer at the Department of Sociology and Social Psychology (DSS) at the University of Cologne. My research focuses on metascience, the spatial and temporal dynamics of antisocial behaviour, and perceptions of antisocial behaviour and crime, with particular attention to their impact on the community and individual psychological wellbeing. Using computational social science and research synthesis methods, I analyse how crime and social attitudes evolve across contexts and time while promoting Open Science practices to enhance transparency and reproducibility.\nIn my teaching, I provide students with methodological tools for studying crime patterns, research synthesis, and theory development, with an emphasis on R for data analysis and Open Science practices to support rigorous, collaborative research.\n\n\n\nUniversity of Cologne | Cologne, Germany\nResearcher Associate & Lecturer | Oct 2021 - present\nNetherlands Institute for the Study of Crime and Law Enforcement (NSCR) & University of the Basque Country | Amsterdam, The Netherlands\nPostdoctoral Researcher | Jan 2020 - Sep 2021\n\n\n\nUniversity of the Basque Country | Donostia, Spain\nPhD in Psychology | Oct 2019\nUniversity of Santiago de Compostela | Santiago de Compostela, Spain\nMSc in Psychology | Jun 2015\nUniversity of the Basque Country | Donostia, Spain\nBSc in Psychology | Jul 2013"
   },
   {
     "objectID": "about.html#about-me",
@@ -319,6 +312,6 @@
     "href": "about.html#education",
     "title": "Alex Trinidad",
     "section": "",
-    "text": "University of the Basque Country | Donostia, Spain\nPh.D. in Psychology | Oct 2019\nUniversity of Santiago de Compostela | Santiago de Compostela, Spain\nM.Sc. in Psychology | Jun 2015\nUniversity of the Basque Country | Donostia, Spain\nB.Sc. in Psychology | Jul 2013"
+    "text": "University of the Basque Country | Donostia, Spain\nPhD in Psychology | Oct 2019\nUniversity of Santiago de Compostela | Santiago de Compostela, Spain\nMSc in Psychology | Jun 2015\nUniversity of the Basque Country | Donostia, Spain\nBSc in Psychology | Jul 2013"
   }
 ]

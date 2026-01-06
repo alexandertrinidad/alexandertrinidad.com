@@ -197,11 +197,11 @@ ul.task-list li input[type="checkbox"] {
 <section id="education" class="level2">
 <h2 data-anchor-id="education">Education</h2>
 <p><strong>University of the Basque Country</strong> | Donostia, Spain</p>
-<p><em>Ph.D.&nbsp;in Psychology</em> | Oct 2019</p>
+<p><em>PhD in Psychology</em> | Oct 2019</p>
 <p><strong>University of Santiago de Compostela</strong> | Santiago de Compostela, Spain</p>
-<p><em>M.Sc. in Psychology</em> | Jun 2015</p>
+<p><em>MSc in Psychology</em> | Jun 2015</p>
 <p><strong>University of the Basque Country</strong> | Donostia, Spain</p>
-<p><em>B.Sc. in Psychology</em> | Jul 2013</p>
+<p><em>BSc in Psychology</em> | Jul 2013</p>
 </section>
 </div></div>
 </div>
@@ -296,7 +296,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   }
     var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
     var mailtoRegex = new RegExp(/^mailto:/);
-      var filterRegex = new RegExp('/' + window.location.host + '/');
+      var filterRegex = new RegExp("https:\/\/www\.alexandertrinidad\.com");
     var isInternal = (href) => {
         return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
     }
