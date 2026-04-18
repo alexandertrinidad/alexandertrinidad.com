@@ -25,6 +25,7 @@ categories:
   - robustness
 ---
 [![](https://img.shields.io/badge/Final_Version-Published_Version-blue)](https://doi.org/10.1038/s41586-025-09844-9)
+[![](https://img.shields.io/badge/PDF-Green_Open_Access_Version-darkgreen)](https://doi.org/10.31222/osf.io/twqsv_v1)
 
 ## Citation (APA 7)
 
