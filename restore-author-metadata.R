@@ -71,9 +71,22 @@ restore_author_metadata <- function(write = FALSE, root = getwd()) {
       "André Ernst" = entry("0000-0002-6258-748X", cologne),
       "Fabian A Hasselhorn" = entry(
         "0000-0002-8450-7911",
-        "University of Cologne, Germany & Bielefeld University, Germany"
+        c("University of Cologne, Germany", "Bielefeld University, Germany")
       )
-    )
+    ),
+    "10.1089/cyber.2024.0476" = list(
+      "Alexander Trinidad" = entry(alex, cologne),
+      "Verónica Marcos" = entry("0000-0002-5751-8885", santiago),
+      "Álvaro Montes" = entry("0000-0003-4370-4465", santiago),
+      "Dolores Seijo" = entry(santiago)
+    ),
+    "10.1089/cyber.2024.0476" = list(
+      " Laura Young" = entry(
+        "0009-0007-1407-179X",
+        "University of Mannheim, Germany"
+      ),
+      "Alexander Trinidad" = entry(alex, cologne),
+    ),
   )
   norm <- function(x) {
     tolower(gsub(
