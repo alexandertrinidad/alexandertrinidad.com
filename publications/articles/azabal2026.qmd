@@ -1,12 +1,26 @@
 ---
 title: A comparative study on online victimization perceptions (cyberbullying, dating violence, and sexual harassment) and psychological symptoms in sexual and gender minority youth
 author:
-- name: Maite Azabal-Gallego
-- name: Alexander Trinidad
-  orcid: 0000-0002-0762-5367
-- name: Verónica Marcos
-- name: Mercedes Novo
-- name: Laura Vozmediano
+  - name: Maite Azabal-Gallego
+    orcid: 0000-0001-8671-2540
+    affiliations:
+      - name: University of the Basque Country (UPV/EHU), Spain
+  - name: Alexander Trinidad
+    orcid: 0000-0002-0762-5367
+    affiliations:
+      - name: University of Cologne, Germany
+  - name: Verónica Marcos
+    orcid: 0000-0002-5751-8885
+    affiliations:
+      - name: University of Santiago de Compostela, Spain
+  - name: Mercedes Novo
+    orcid: 0000-0002-0942-1501
+    affiliations:
+      - name: University of Santiago de Compostela, Spain
+  - name: Laura Vozmediano
+    orcid: 0000-0003-3239-8327
+    affiliations:
+      - name: University of the Basque Country (UPV/EHU), Spain
 year: 2026
 publication: 'Cyberpsychology: Journal of Psychosocial Research on Cyberspace'
 publication-group: peer-reviewed
