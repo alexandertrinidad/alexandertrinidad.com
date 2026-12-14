@@ -1,10 +1,18 @@
 ---
 title: 'Measuring Women’s Perceptions of Safety Using a Web App: A Feasibility Study of City4all web-app'
 author:
-- name: Carlota Jauregui
-- name: Alexander Trinidad
-  orcid: 0000-0002-0762-5367
-- name: Laura Vozmediano
+  - name: Carlota Jauregui
+    orcid: 0000-0003-4968-8670
+    affiliations:
+      - name: University of the Basque Country (UPV/EHU), Spain
+  - name: Alexander Trinidad
+    orcid: 0000-0002-0762-5367
+    affiliations:
+      - name: University of Cologne, Germany
+  - name: Laura Vozmediano
+    orcid: 0000-0003-3239-8327
+    affiliations:
+      - name: University of the Basque Country (UPV/EHU), Spain
 year: 2026
 publication: Revista Iberoamericana de Justicia Terapéutica
 publication-group: peer-reviewed
