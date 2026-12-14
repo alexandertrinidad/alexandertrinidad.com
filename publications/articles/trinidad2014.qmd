@@ -16,9 +16,13 @@ publication: "International E-Journal of Criminal Sciences"
 # pdf: "https://ojs.ehu.eus/index.php/inecs/article/view/13228"
 toc: false
 categories:
-  - juvenile delinquency
-  - official data
-  - article
+- Youth & delinquency
+- Open science & research methods
+final-version: "https://ojs.ehu.eus/index.php/inecs/article/view/13228"
+publication-keywords:
+- juvenile delinquency
+- official data
+- article
 ---
 
 [![](https://img.shields.io/badge/Final_Version-Published_Version_OA-blue)](https://ojs.ehu.eus/index.php/inecs/article/view/13228)
