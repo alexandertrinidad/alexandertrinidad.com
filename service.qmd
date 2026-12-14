@@ -3,7 +3,7 @@ pagetitle: "Service"
 ---
 
 ## Editorial Board
-I serve as Associate Editor for the [*Campbell Systematic Reviews* (Crime and Justice Group)](https://onlinelibrary.wiley.com/page/journal/18911803/homepage/editorial-board) and the [*International E-Journal of Criminal Sciences*](https://ojs.ehu.eus/index.php/inecs/about/editorialTeam). I am also a member of the editorial board of [*Evidence Base: Criminal Justice Research, Policy & Action*](https://www.tandfonline.com/journals/rebj20/about-this-journal#editorial-board) (recently established).
+I serve as Editor for the [*Campbell Systematic Reviews* (Crime and Justice Group)](https://onlinelibrary.wiley.com/page/journal/18911803/homepage/editorial-board) and as Associate Editor for the [*European Jouranl of Criminology*](https://journals.sagepub.com/home/euc). I am also a member of the editorial board of [*Evidence Base: Criminal Justice Research, Policy & Action*](https://www.tandfonline.com/journals/rebj20/about-this-journal#editorial-board) and [*International E-Journal of Criminal Sciences*](https://ojs.ehu.eus/index.php/inecs/about/editorialTeam).
 
 ## Open Science
 
@@ -12,7 +12,17 @@ During my postdoctoral stage at the Netherlands Institute for the Study of Crime
 In 2024, together with [Dr Christof Nägel](https://christofnaegel.netlify.app/), I co-organised the two days in-person workshop on [Open Science and Open Data in European Criminological Research](https://iss-wiso.uni-koeln.de/sites/soziologie/user_upload/Call_for_Papers_Crim_ECONtr_ENOC_UzK.pdf) at the University of Cologne.
 [![](https://img.shields.io/badge/Paper-Proceedings-yellow)](https://doi.org/10.18716/ojs/krimoj/2024.4.7)
 
+Since September 2025, I have been serving as co-chair of the [European Network for Open Criminology (ENOC)](https://esc-enoc.github.io/), a working group of the European Society of Criminology, alongside [Asier Moneva](https://asiermoneva.com/) and [Isabelle van der Vegt](https://isabellevdv.net/). Through this role, I contribute to promoting transparency, reproducibility, and the adoption of open science practices within the criminological research community.
+
+
+
 ## PhD Thesis Examined
-- [Dr Verónica Marcos](https://scholar.google.com/citations?user=UO7GoMgAAAAJ&hl=es) (October, 2023).Victimización en jóvenes en contextos físicos y virtuales. Promoción de la seguridad en el ámbito educativo. Ph.D. thesis, University of Santiago de Compostela, Spain [![](https://img.shields.io/badge/Document-Thesis-yellow)](https://minerva.usc.gal/entities/publication/d11a2ca9-c73d-4b8f-a4f4-fffbce3674a7)
+- [Dr Barbara Presa Gaspar](https://ekoizpen-zientifikoa.ehu.eus/investigadores/128659/publicaciones?lang=en). Evaluation of a Program to Promote Psychopharmacological Adherence in Prison Settings. Itsaskortasun psikofarmakologikoa sustatzeko programaren ebaluazioa espetxe testuinguruan. (October 2026) PhD thesis, University of the Basque Country, Spain
+
+- Dr Uxue Martin Silva. (July 2026) La victimización por deliots de odio contra las minorias étnicas y religiosas y la comunidad LGTBI en la CAV. Aproximación a través de un estudio de encuesta. Victimization by Hate Crimes Against Ethnic and Religious Minorities and the LGBTI Community in the Basque Country. PhD thesis, University of the Basque Country, Spain[![](https://img.shields.io/badge/Document-Thesis-yellow](https://addi.ehu.eus/handle/10810/80588) 
+
+-[Dr Ana Isabel Jiménez González](https://orcid.org/0000-0002-8209-3102) (June 2026). Verificabilidad aparente y sinceridad en delitos menores Apparent Verifiability and Honesty in Minor Offenses PhD thesis, University of Salamanca, Spain [![](https://img.shields.io/badge/Document-Thesis-yellow](https://dialnet.unirioja.es/servlet/tesis?codigo=408859)
+
+- [Dr Verónica Marcos](https://scholar.google.com/citations?user=UO7GoMgAAAAJ&hl=es) (October, 2023).Victimización en jóvenes en contextos físicos y virtuales. Promoción de la seguridad en el ámbito educativo. PhD thesis, University of Santiago de Compostela, Spain [![](https://img.shields.io/badge/Document-Thesis-yellow)](https://minerva.usc.gal/entities/publication/d11a2ca9-c73d-4b8f-a4f4-fffbce3674a7)
 
 
