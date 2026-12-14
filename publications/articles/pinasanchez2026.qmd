@@ -14,6 +14,7 @@ author:
     affiliations:
       - name: University of Cologne, Germany
 year: 2026
+date: 2026-09-28
 publication: TeMA - Journal of Land Use, Mobility and Environment
 publication-group: peer-reviewed
 categories:
