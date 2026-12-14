@@ -1,0 +1,40 @@
+---
+title: 'Measuring Women’s Perceptions of Safety Using a Web App: A Feasibility Study of City4all web-app'
+author:
+- name: Carlota Jauregui
+- name: Alexander Trinidad
+  orcid: 0000-0002-0762-5367
+- name: Laura Vozmediano
+year: 2026
+publication: Revista Iberoamericana de Justicia Terapéutica
+publication-group: peer-reviewed
+categories:
+- Crime, space & environment
+- Crime & safety perceptions
+doi: https://doi.org/10.70478/rijt.2026.13.07
+open-access: true
+pdf: https://www.justiciaterapeutica.com/pdf/7.pdf
+google-scholar: true
+citation:
+  type: article-journal
+  container-title: Revista Iberoamericana de Justicia Terapéutica
+  doi: 10.70478/rijt.2026.13.07
+  volume: 13
+  issue: 1
+  page: 62-71
+final-version: "https://doi.org/10.70478/rijt.2026.13.07"
+publication-keywords:
+- crime perceptions
+- environment
+- mixed methods
+---
+
+## Citation (APA 7)
+
+> Jauregui, C., Trinidad, A., & Vozmediano, L. (2026). Measuring women’s perceptions of safety using a web app: A feasibility study of City4all web-app. *Revista Iberoamericana de Justicia Terapéutica, 13*(1), 62–71. https://doi.org/10.70478/rijt.2026.13.07
+
+## Research summary
+
+A pilot study assesses the feasibility of using the City4all web application to record women’s experiences of safety in everyday settings. The results indicate potential for measuring situational perceptions but also identify challenges in maintaining participant engagement.
+
+[Read the published version](https://doi.org/10.70478/rijt.2026.13.07)
