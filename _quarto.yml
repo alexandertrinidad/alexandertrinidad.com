@@ -11,8 +11,7 @@ website:
   cookie-consent: false
   page-footer:
     left: "&copy; Copyright 2025 Alexander Trinidad. Licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)"
-    right: "Built with ![](images/fa6-brands--r-project.svg) and 
-    [Quarto](https://quarto.org/). See code inspired by these [sources](source.qmd)"
+    right: "Built with ![](/images/fa6-brands--r-project.svg) and [Quarto](https://quarto.org/). See code inspired by these [sources](/source.qmd)"
 
   navbar:
     background: secondary
