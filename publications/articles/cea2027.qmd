@@ -1,0 +1,41 @@
+---
+title: Towards a predictive model of reporting delay in child sexual abuse
+author:
+- name: Blanca Cea
+- name: Álvaro Montes
+- name: Alexander Trinidad
+  orcid: 0000-0002-0762-5367
+- name: Ramón Arce
+year: 2027
+publication: International Journal of Law, Crime and Justice
+publication-group: peer-reviewed
+categories:
+- Psychology & behaviour
+- Victimisation & forensic psychology
+doi: https://doi.org/10.1016/j.ijlcj.2026.100928
+open-access: true
+date: '2027'
+published-online: '2026-12-05'
+google-scholar: true
+citation:
+  type: article-journal
+  container-title: International Journal of Law, Crime and Justice
+  doi: 10.1016/j.ijlcj.2026.100928
+  volume: 88
+  page: '100928'
+final-version: "https://doi.org/10.1016/j.ijlcj.2026.100928"
+publication-keywords:
+- victimization
+- forensic psychology
+- child sexual abuse
+---
+
+## Citation
+
+> Cea, B., Montes, Á., Trinidad, A., & Arce, R. (2027). Towards a predictive model of reporting delay in child sexual abuse. *International Journal of Law, Crime and Justice, 88*, Article 100928. https://doi.org/10.1016/j.ijlcj.2026.100928
+
+## Research summary
+
+Using 312 Spanish court judgments, this study examines factors associated with delays in disclosing and formally reporting child sexual abuse. The findings highlight the importance of early identification and prevention in family and school settings.
+
+[Read the published version and abstract](https://doi.org/10.1016/j.ijlcj.2026.100928)
