@@ -20,9 +20,14 @@ publication: "Nature"
 # materials: "https://osf.io/q5h2c/?view_only="
 toc: false
 categories:
-  - meta-science 
-  - multi-analyst
-  - robustness
+- Open science & research methods
+final-version: "https://doi.org/10.1038/s41586-025-09844-9"
+postprint: "https://doi.org/10.31222/osf.io/twqsv_v1"
+doi: "https://doi.org/10.1038/s41586-025-09844-9"
+publication-keywords:
+- meta-science
+- multi-analyst
+- robustness
 ---
 [![](https://img.shields.io/badge/Final_Version-Published_Version-blue)](https://doi.org/10.1038/s41586-025-09844-9)
 [![](https://img.shields.io/badge/PDF-Green_Open_Access_Version-darkgreen)](https://doi.org/10.31222/osf.io/twqsv_v1)
