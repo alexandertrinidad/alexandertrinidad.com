@@ -24,10 +24,15 @@ publication: "Crime & Delinquency"
 # doi: "https://doi.org/10.1177/0011128720916141"
 toc: false
 categories:
-  - juvenile delinquency
-  - geometry of crime
-  - crime patterns
-  - article
+- Crime, space & environment
+- Youth & delinquency
+final-version: "https://doi.org/10.1177/0011128720916141"
+doi: "https://doi.org/10.1177/0011128720916141"
+publication-keywords:
+- juvenile delinquency
+- geometry of crime
+- crime patterns
+- article
 ---
 
 [![](https://img.shields.io/badge/Final_Version-Published_Version-blue)](https://doi.org/10.1177/0011128720916141)
