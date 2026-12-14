@@ -81,11 +81,12 @@ restore_author_metadata <- function(write = FALSE, root = getwd()) {
       "Dolores Seijo" = entry(santiago)
     ),
     "10.1089/cyber.2024.0476" = list(
-      " Laura Young" = entry(
+      "Laura Young" = entry(
         "0009-0007-1407-179X",
         "University of Mannheim, Germany"
       ),
       "Alexander Trinidad" = entry(alex, cologne),
+      "Maite Azabal-Gallego" = entry("0000-0001-8671-2540", basque)
     ),
   )
   norm <- function(x) {
