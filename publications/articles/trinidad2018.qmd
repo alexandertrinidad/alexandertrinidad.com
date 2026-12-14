@@ -20,11 +20,17 @@ publication: "Crime Psychology Review"
 # doi: "https://doi.org/10.1080/23744006.2019.1591693"
 toc: false
 categories:
-  - juvenile delinquency
-  - environment
-  - context
-  - systematic review
-  - article
+- Crime, space & environment
+- Youth & delinquency
+- Open science & research methods
+final-version: "https://doi.org/10.1080/23744006.2019.1591693"
+doi: "https://doi.org/10.1080/23744006.2019.1591693"
+publication-keywords:
+- juvenile delinquency
+- environment
+- context
+- systematic review
+- article
 ---
 
 [![](https://img.shields.io/badge/Final_Version-Published_Version-blue)](https://doi.org/10.1080/23744006.2019.1591693)
