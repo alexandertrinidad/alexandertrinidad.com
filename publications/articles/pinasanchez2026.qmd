@@ -1,0 +1,38 @@
+---
+title: On the importance of subjective perceptions of safety. Limits of the 2026 UK road safety strategy
+author:
+- name: Jose Pina-Sánchez
+- name: Ian Loader
+- name: Alexander Trinidad
+  orcid: 0000-0002-0762-5367
+year: 2026
+publication: TeMA - Journal of Land Use, Mobility and Environment
+publication-group: peer-reviewed
+categories:
+- Crime, space & environment
+- Crime & safety perceptions
+doi: https://doi.org/10.6093/1970-9870/13513
+open-access: true
+publication-kind: Peer-reviewed review note
+google-scholar: true
+citation:
+  type: article-journal
+  container-title: TeMA - Journal of Land Use, Mobility and Environment
+  doi: 10.6093/1970-9870/13513
+  volume: 19
+  issue: 2
+final-version: "https://doi.org/10.6093/1970-9870/13513"
+publication-keywords:
+- crime perceptions
+- active mobility
+---
+
+## Citation (APA 7)
+
+> Pina-Sánchez, J., Loader, I., & Trinidad, A. (2026). On the importance of subjective perceptions of safety. Limits of the 2026 UK road safety strategy. *TeMA - Journal of Land Use, Mobility and Environment, 19*(2). https://doi.org/10.6093/1970-9870/13513
+
+## Research summary
+
+This contribution considers the role of subjective safety perceptions in road safety policy and examines limitations of the 2026 UK road safety strategy.
+
+[Read the published version](https://doi.org/10.6093/1970-9870/13513)
