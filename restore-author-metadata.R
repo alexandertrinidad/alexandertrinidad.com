@@ -68,6 +68,7 @@ restore_author_metadata <- function(write = FALSE, root = getwd()) {
     ),
     "10.1177/14773708261504368" = list(
       "Alexander Trinidad" = entry(alex, cologne),
+      "André Ernst" = entry("0000-0002-6258-748X", cologne),
       "Fabian A Hasselhorn" = entry(
         "0000-0002-8450-7911",
         "University of Cologne, Germany & Bielefeld University, Germany"
