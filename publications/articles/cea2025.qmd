@@ -25,10 +25,16 @@ publication: "The European Journal of Psychology Applied to Legal Context"
 # postprint: ""
 toc: false
 categories:
-  - meta-analysis
-  - systematic review
-  - csa
-  - victimization
+- Psychology & behaviour
+- Victimisation & forensic psychology
+- Open science & research methods
+final-version: "https://journals.copmadrid.org/ejpalc/archivos/1889-1861-ejpalc-17-2-0111.pdf"
+doi: "https://doi.org/10.5093/ejpalc2025a10"
+publication-keywords:
+- meta-analysis
+- systematic review
+- csa
+- victimization
 ---
 
 [![](https://img.shields.io/badge/Final_Version-Published_Version_OA-blue)](https://journals.copmadrid.org/ejpalc/archivos/1889-1861-ejpalc-17-2-0111.pdf)
