@@ -80,7 +80,7 @@ restore_author_metadata <- function(write = FALSE, root = getwd()) {
       "Álvaro Montes" = entry("0000-0003-4370-4465", santiago),
       "Dolores Seijo" = entry(santiago)
     ),
-    "10.1089/cyber.2024.0476" = list(
+    "10.5093/ejpalc2025a7" = list(
       "Laura Young" = entry(
         "0009-0007-1407-179X",
         "University of Mannheim, Germany"
@@ -88,6 +88,17 @@ restore_author_metadata <- function(write = FALSE, root = getwd()) {
       "Alexander Trinidad" = entry(alex, cologne),
       "Maite Azabal-Gallego" = entry("0000-0001-8671-2540", basque)
     ),
+    "Examining Temporal and Spatial Dynamics of Tourist and Resident Robberies: A Comparative Analysis" = list(
+      "Alexander Trinidad" = entry(alex, cologne),
+      "Nerea Mareteache" = entry(
+        "0000-0003-4534-5320",
+        "California State University San Bernardino, USA"
+      ),
+      "Juanjo Medina" = entry(
+        "0000-0003-4407-8830",
+        "University of Seville, Spain"
+      )
+    )
   )
   norm <- function(x) {
     tolower(gsub(
