@@ -1,9 +1,14 @@
 ---
 title: 'Open science in European criminology: The end of the beginning?'
 author:
-- name: Christof Nägel
-- name: Alexander Trinidad
-  orcid: 0000-0002-0762-5367
+  - name: Christof Nägel
+    orcid: 0000-0003-2161-539X
+    affiliations:
+      - name: University of Cologne, Germany
+  - name: Alexander Trinidad
+    orcid: 0000-0002-0762-5367
+    affiliations:
+      - name: University of Cologne, Germany
 year: 2026
 publication: European Journal of Criminology
 publication-group: other
