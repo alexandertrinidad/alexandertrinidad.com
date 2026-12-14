@@ -1,10 +1,18 @@
 ---
 title: On the importance of subjective perceptions of safety. Limits of the 2026 UK road safety strategy
 author:
-- name: Jose Pina-Sánchez
-- name: Ian Loader
-- name: Alexander Trinidad
-  orcid: 0000-0002-0762-5367
+  - name: Jose Pina-Sánchez
+    orcid: 0000-0002-9416-6022
+    affiliations:
+      - name: University of Leeds, UK
+  - name: Ian Loader
+    orcid: 0000-0002-6419-0486
+    affiliations:
+      - name: University of Oxford, UK
+  - name: Alexander Trinidad
+    orcid: 0000-0002-0762-5367
+    affiliations:
+      - name: University of Cologne, Germany
 year: 2026
 publication: TeMA - Journal of Land Use, Mobility and Environment
 publication-group: peer-reviewed
