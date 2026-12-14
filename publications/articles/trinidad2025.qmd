@@ -12,6 +12,7 @@ author:
     affiliation: University of Santiago de Compostela, Spain
   - name: Álvaro Montes
     url: https://www.researchgate.net/profile/Alvaro-Montes-2
+    orcid: 0000-0003-4370-4465
     affiliation: University of Santiago de Compostela, Spain  
   - name: Dolores Seijo
     url: https://www.researchgate.net/profile/Dolores-Seijo
