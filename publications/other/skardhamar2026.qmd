@@ -1,12 +1,28 @@
 ---
 title: Criminology is lagging behind
 author:
-- name: Torbjørn Skardhamar
-- name: Asier Moneva
-- name: Alexander Trinidad
-  orcid: 0000-0002-0762-5367
-- name: Isabelle van der Vegt
-- name: Jakob Demant
+  - name: Torbjørn Skardhamar
+    orcid: 0000-0002-5589-8570
+    affiliations:
+      - name: University of Oslo, Norway
+  - name: Asier Moneva
+    orcid: 0000-0002-2156-0213
+    affiliations:
+      - name: Netherlands Institute for the Study of Crime and Law Enforcement (NSCR),
+          Netherlands
+      - name: The Hague University of Applied Sciences, Netherlands
+  - name: Alexander Trinidad
+    orcid: 0000-0002-0762-5367
+    affiliations:
+      - name: University of Cologne, Germany
+  - name: Isabelle van der Vegt
+    orcid: 0000-0001-6448-3388
+    affiliations:
+      - name: Utrecht University, Netherlands
+  - name: Jakob Demant
+    orcid: 0000-0003-3333-224X
+    affiliations:
+      - name: University of Copenhagen, Denmark
 year: 2026
 publication: Criminology in Europe — Newsletter of the European Society of Criminology (2025/3)
 publication-group: other
