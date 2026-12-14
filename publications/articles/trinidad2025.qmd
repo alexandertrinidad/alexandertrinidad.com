@@ -25,10 +25,19 @@ publication: "Cyberpsychology, Behavior, and Social Networking"
 
 toc: false
 categories:
-  - crime perceptions
-  - cyberpsychology
-  - victimization
-  - article
+- Crime & safety perceptions
+- Psychology & behaviour
+- Youth & delinquency
+final-version: "https://doi.org/10.1089/cyber.2024.0476"
+postprint: "https://www.alexandertrinidad.com/files/trinidad_prev_cyber_foc_2025.pdf"
+materials: "https://osf.io/rfnst/"
+code: "https://github.com/alexandertrinidad/trinidad_2025_negative_online_experience"
+doi: "https://doi.org/10.1089/cyber.2024.0476"
+publication-keywords:
+- crime perceptions
+- cyberpsychology
+- victimization
+- article
 ---
 
 [![](https://img.shields.io/badge/Final_Version-Published_Version-blue)](https://doi.org/10.1089/cyber.2024.0476)
