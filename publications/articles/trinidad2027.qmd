@@ -1,0 +1,47 @@
+---
+title: "Examining the link between low self-control and COVID-19 measures adherence: A specification curve analysis approach"
+author:
+  - name: Alexander Trinidad
+    orcid: "0000-0002-0762-5367"
+    affiliations:
+      - name: University of Cologne, Germany
+  - name: André Ernst
+    orcid: "0000-0002-6258-748X"
+    affiliations:
+      - name: University of Cologne, Germany
+  - name: Fabian A Hasselhorn
+    orcid: "0000-0002-8450-7911"
+    affiliations:
+      - name: University of Cologne, Germany
+      - name: Bielefeld University, Germany
+year: 2027
+date: 2026-11-28
+publication: European Journal of Criminology
+publication-group: peer-reviewed
+materials: "https://osf.io/74g6b/overview?view_only=7202bde162fe455e917cbf97b19ef78d"
+categories:
+  - Psychology & behaviour
+  - Open science & research methods
+doi: "10.1177/14773708261504368"
+final-version: https://doi.org/10.1177/14773708261504368
+open-access: true
+preprint: https://doi.org/10.31235/osf.io/fma4e_v1
+google-scholar: true
+citation:
+  type: article-journal
+  container-title: European Journal of Criminology
+  doi: "10.1177/14773708261504368"
+aliases:
+  - /publications/working-papers/trinidad2025.html
+---
+
+## Citation (APA 7)
+
+> Trinidad, A., Ernst, A., & Hasselhorn, F. A. (2027). Examining the link between low self-control and COVID-19 measures adherence: A specification curve analysis approach. *European Journal of Criminology*. Advance online publication. <https://doi.org/10.1177/14773708261504368>
+
+## Research summary
+
+The study examines the relationship between low self-control and compliance with COVID-19 measures in Germany using specification curve analysis. It explores how alternative analytical decisions affect the observed association, highlighting the importance of measurement choices and transparent research practices.
+
+[Published article and abstract](https://doi.org/10.1177/14773708261504368) · [Preprint](https://doi.org/10.31235/osf.io/fma4e_v1)
+
