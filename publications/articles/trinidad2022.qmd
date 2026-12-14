@@ -20,11 +20,17 @@ publication: "Environment and Behavior"
 # pdf: "files/trinidad_2022_juv_met.pdf"
 toc: false
 categories:
-  - juvenile delinquency
-  - geometry of crime
-  - crime patterns
-  - environment
-  - article
+- Crime, space & environment
+- Youth & delinquency
+final-version: "https://doi.org/10.1177/00139165211060521"
+postprint: "https://www.alexandertrinidad.com/publications/articles/files/trinidad_2022_juv_met.pdff"
+doi: "https://doi.org/10.1177/00139165211060521"
+publication-keywords:
+- juvenile delinquency
+- geometry of crime
+- crime patterns
+- environment
+- article
 ---
 
 [![](https://img.shields.io/badge/Final_Version-Published_Version-blue)](https://doi.org/10.1177/00139165211060521)
