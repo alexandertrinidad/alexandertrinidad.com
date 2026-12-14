@@ -1,0 +1,42 @@
+---
+title: A comparative study on online victimization perceptions (cyberbullying, dating violence, and sexual harassment) and psychological symptoms in sexual and gender minority youth
+author:
+- name: Maite Azabal-Gallego
+- name: Alexander Trinidad
+  orcid: 0000-0002-0762-5367
+- name: Verónica Marcos
+- name: Mercedes Novo
+- name: Laura Vozmediano
+year: 2026
+publication: 'Cyberpsychology: Journal of Psychosocial Research on Cyberspace'
+publication-group: peer-reviewed
+categories:
+- Crime & safety perceptions
+- Psychology & behaviour
+- Victimisation & forensic psychology
+doi: https://doi.org/10.5817/CP2026-3-3
+open-access: true
+date: '2026-06-30'
+google-scholar: true
+citation:
+  type: article-journal
+  container-title: 'Cyberpsychology: Journal of Psychosocial Research on Cyberspace'
+  doi: 10.5817/CP2026-3-3
+  volume: 20
+  issue: 3
+final-version: "https://doi.org/10.5817/CP2026-3-3"
+publication-keywords:
+- cyberpsychology
+- crime perceptions
+- victimization
+---
+
+## Citation (APA 7)
+
+> Azabal-Gallego, M., Trinidad, A., Marcos, V., Novo, M., & Vozmediano, L. (2026). A comparative study on online victimization perceptions (cyberbullying, dating violence, and sexual harassment) and psychological symptoms in sexual and gender minority youth. *Cyberpsychology: Journal of Psychosocial Research on Cyberspace, 20*(3), Article 3. https://doi.org/10.5817/CP2026-3-3
+
+## Research summary
+
+This cross-sectional study compares perceived online victimization risks, related worries and psychological symptoms among sexual and gender minority adolescents and their peers. The study draws on questionnaire responses from 824 young people in Spain.
+
+[Read the published version](https://doi.org/10.5817/CP2026-3-3)
