@@ -108,10 +108,10 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-project','listing-website','listing-format','listing-engines','listing-language','listing-title','listing-type','listing-author','listing-year','listing-publication','listing-toc','listing-categories','listing-final-version','listing-postprint','listing-doi','listing-publication-keywords','listing-path','listing-outputHref','listing-description','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-publication-group','listing-open-access','listing-date','listing-google-scholar','listing-citation','listing-date-modified','listing-published-online','listing-pdf','listing-materials','listing-publication-kind','listing-code',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-year-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] }],
+      valueNames: ['listing-project','listing-website','listing-format','listing-engines','listing-language','listing-title','listing-type','listing-author','listing-year','listing-publication','listing-toc','listing-categories','listing-final-version','listing-postprint','listing-doi','listing-publication-keywords','listing-path','listing-outputHref','listing-description','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-publication-group','listing-open-access','listing-date','listing-google-scholar','listing-citation','listing-date-modified','listing-published-online','listing-pdf','listing-materials','listing-publication-kind','listing-code','listing-preprint','listing-aliases',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-year-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] }],
       page: 5,
     pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
-      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-title","listing-type","listing-author","listing-year","listing-publication","listing-toc","listing-categories","listing-final-version","listing-postprint","listing-doi","listing-publication-keywords","listing-path","listing-outputHref","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-publication-group","listing-open-access","listing-date","listing-google-scholar","listing-citation","listing-date-modified","listing-published-online","listing-pdf","listing-materials","listing-publication-kind","listing-code"],
+      searchColumns: ["listing-project","listing-website","listing-format","listing-engines","listing-language","listing-title","listing-type","listing-author","listing-year","listing-publication","listing-toc","listing-categories","listing-final-version","listing-postprint","listing-doi","listing-publication-keywords","listing-path","listing-outputHref","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-publication-group","listing-open-access","listing-date","listing-google-scholar","listing-citation","listing-date-modified","listing-published-online","listing-pdf","listing-materials","listing-publication-kind","listing-code","listing-preprint","listing-aliases"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -249,7 +249,7 @@ window.Quarto = {
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(22)</span></div><div class="category" data-category="Q3JpbWUlMjAlMjYlMjBzYWZldHklMjBwZXJjZXB0aW9ucw==">Crime &amp; safety perceptions <span class="quarto-category-count">(7)</span></div><div class="category" data-category="Q3JpbWUlMkMlMjBzcGFjZSUyMCUyNiUyMGVudmlyb25tZW50">Crime, space &amp; environment <span class="quarto-category-count">(11)</span></div><div class="category" data-category="T3BlbiUyMHNjaWVuY2UlMjAlMjYlMjByZXNlYXJjaCUyMG1ldGhvZHM=">Open science &amp; research methods <span class="quarto-category-count">(9)</span></div><div class="category" data-category="UHN5Y2hvbG9neSUyMCUyNiUyMGJlaGF2aW91cg==">Psychology &amp; behaviour <span class="quarto-category-count">(5)</span></div><div class="category" data-category="VmljdGltaXNhdGlvbiUyMCUyNiUyMGZvcmVuc2ljJTIwcHN5Y2hvbG9neQ==">Victimisation &amp; forensic psychology <span class="quarto-category-count">(6)</span></div><div class="category" data-category="WW91dGglMjAlMjYlMjBkZWxpbnF1ZW5jeQ==">Youth &amp; delinquency <span class="quarto-category-count">(7)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(23)</span></div><div class="category" data-category="Q3JpbWUlMjAlMjYlMjBzYWZldHklMjBwZXJjZXB0aW9ucw==">Crime &amp; safety perceptions <span class="quarto-category-count">(7)</span></div><div class="category" data-category="Q3JpbWUlMkMlMjBzcGFjZSUyMCUyNiUyMGVudmlyb25tZW50">Crime, space &amp; environment <span class="quarto-category-count">(11)</span></div><div class="category" data-category="T3BlbiUyMHNjaWVuY2UlMjAlMjYlMjByZXNlYXJjaCUyMG1ldGhvZHM=">Open science &amp; research methods <span class="quarto-category-count">(10)</span></div><div class="category" data-category="UHN5Y2hvbG9neSUyMCUyNiUyMGJlaGF2aW91cg==">Psychology &amp; behaviour <span class="quarto-category-count">(6)</span></div><div class="category" data-category="VmljdGltaXNhdGlvbiUyMCUyNiUyMGZvcmVuc2ljJTIwcHN5Y2hvbG9neQ==">Victimisation &amp; forensic psychology <span class="quarto-category-count">(6)</span></div><div class="category" data-category="WW91dGglMjAlMjYlMjBkZWxpbnF1ZW5jeQ==">Youth &amp; delinquency <span class="quarto-category-count">(7)</span></div></div></div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
@@ -505,6 +505,12 @@ window.Quarto = {
       <option value="listing-code" data-direction="asc">
         code
       </option>
+      <option value="listing-preprint" data-direction="asc">
+        preprint
+      </option>
+      <option value="listing-aliases" data-direction="asc">
+        aliases
+      </option>
     </select>
   </div>
     <div class="input-group input-group-sm quarto-listing-filter">
@@ -589,7 +595,23 @@ window.Quarto = {
     </div>
   </li>
 
-  <li data-index="5" data-categories="UHN5Y2hvbG9neSUyMCUyNiUyMGJlaGF2aW91ciUyQ1ZpY3RpbWlzYXRpb24lMjAlMjYlMjBmb3JlbnNpYyUyMHBzeWNob2xvZ3klMkNPcGVuJTIwc2NpZW5jZSUyMCUyNiUyMHJlc2VhcmNoJTIwbWV0aG9kcw==" data-listing-file-modified-sort="1797242140625" data-listing-reading-time-sort="2" data-listing-word-count-sort="345" data-listing-year-sort="2025">
+  <li data-index="5" data-categories="UHN5Y2hvbG9neSUyMCUyNiUyMGJlaGF2aW91ciUyQ09wZW4lMjBzY2llbmNlJTIwJTI2JTIwcmVzZWFyY2glMjBtZXRob2Rz" data-listing-date-sort="1795820400000" data-listing-file-modified-sort="1797244693774" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="94" data-listing-year-sort="2026">
+    <span class="listing-title lead">Examining the link between low self-control and COVID-19 measures adherence: A specification curve analysis approach</span><br>
+    <span class="listing-author">Alexander Trinidad, André Ernst, Fabian A Hasselhorn</span><br>
+    <span class="listing-publication fst-italic">European Journal of Criminology</span>
+    <span class="listing-year">(2026)</span>
+    
+    <div class="pub-actions">
+    
+      <a href="https://doi.org/10.1177/14773708261504368" class="btn btn-sm pub-resource pub-resource-open" target="_blank" rel="noopener noreferrer" title="Open access: Final version"><i class="bi bi-unlock" aria-hidden="true"></i> Final version</a>
+    
+      <a href="https://doi.org/10.31235/osf.io/fma4e_v1" class="btn btn-sm pub-resource pub-resource-open" target="_blank" rel="noopener noreferrer" title="Open access: Preprint"><i class="bi bi-unlock" aria-hidden="true"></i> Preprint</a>
+    
+      <a class="pub-abstract" href="./publications/articles/trinidad2026.html">Abstract &amp; citation</a>
+    </div>
+  </li>
+
+  <li data-index="6" data-categories="UHN5Y2hvbG9neSUyMCUyNiUyMGJlaGF2aW91ciUyQ1ZpY3RpbWlzYXRpb24lMjAlMjYlMjBmb3JlbnNpYyUyMHBzeWNob2xvZ3klMkNPcGVuJTIwc2NpZW5jZSUyMCUyNiUyMHJlc2VhcmNoJTIwbWV0aG9kcw==" data-listing-file-modified-sort="1797242140625" data-listing-reading-time-sort="2" data-listing-word-count-sort="345" data-listing-year-sort="2025">
     <span class="listing-title lead">Forensic Psychological Harm in Victims of Child Sexual Abuse: A Meta-analytic Review</span><br>
     <span class="listing-author">Blanca Cea, Álvaro Montes, Alex Trinidad, Ramón Arce</span><br>
     <span class="listing-publication fst-italic">The European Journal of Psychology Applied to Legal Context</span>
@@ -603,7 +625,7 @@ window.Quarto = {
     </div>
   </li>
 
-  <li data-index="6" data-categories="Q3JpbWUlMkMlMjBzcGFjZSUyMCUyNiUyMGVudmlyb25tZW50JTJDQ3JpbWUlMjAlMjYlMjBzYWZldHklMjBwZXJjZXB0aW9ucw==" data-listing-file-modified-sort="1797242140628" data-listing-reading-time-sort="1" data-listing-word-count-sort="126" data-listing-year-sort="2025">
+  <li data-index="7" data-categories="Q3JpbWUlMkMlMjBzcGFjZSUyMCUyNiUyMGVudmlyb25tZW50JTJDQ3JpbWUlMjAlMjYlMjBzYWZldHklMjBwZXJjZXB0aW9ucw==" data-listing-file-modified-sort="1797242140628" data-listing-reading-time-sort="1" data-listing-word-count-sort="126" data-listing-year-sort="2025">
     <span class="listing-title lead">Women’s safety perception before and after the reconstruction of an urban area: A mixed method research</span><br>
     <span class="listing-author">Carlota Jauregui, Alex Trinidad, Laura Vozmediano</span><br>
     <span class="listing-publication fst-italic">Violence Against Women</span>
@@ -621,7 +643,7 @@ window.Quarto = {
     </div>
   </li>
 
-  <li data-index="7" data-categories="Q3JpbWUlMjAlMjYlMjBzYWZldHklMjBwZXJjZXB0aW9ucyUyQ1BzeWNob2xvZ3klMjAlMjYlMjBiZWhhdmlvdXIlMkNZb3V0aCUyMCUyNiUyMGRlbGlucXVlbmN5" data-listing-file-modified-sort="1797242140668" data-listing-reading-time-sort="2" data-listing-word-count-sort="247" data-listing-year-sort="2025">
+  <li data-index="8" data-categories="Q3JpbWUlMjAlMjYlMjBzYWZldHklMjBwZXJjZXB0aW9ucyUyQ1BzeWNob2xvZ3klMjAlMjYlMjBiZWhhdmlvdXIlMkNZb3V0aCUyMCUyNiUyMGRlbGlucXVlbmN5" data-listing-file-modified-sort="1797242140668" data-listing-reading-time-sort="2" data-listing-word-count-sort="247" data-listing-year-sort="2025">
     <span class="listing-title lead">Negative online experiences, worry, and risk perception among adolescents: Gender differences and implications for cybercrime awareness</span><br>
     <span class="listing-author">Alex Trinidad, Verónica Marcos, Álvaro Montes, Dolores Seijo</span><br>
     <span class="listing-publication fst-italic">Cyberpsychology, Behavior, and Social Networking</span>
@@ -641,7 +663,7 @@ window.Quarto = {
     </div>
   </li>
 
-  <li data-index="8" data-categories="Q3JpbWUlMkMlMjBzcGFjZSUyMCUyNiUyMGVudmlyb25tZW50JTJDQ3JpbWUlMjAlMjYlMjBzYWZldHklMjBwZXJjZXB0aW9ucw==" data-listing-file-modified-sort="1797242140669" data-listing-reading-time-sort="1" data-listing-word-count-sort="127" data-listing-year-sort="2025">
+  <li data-index="9" data-categories="Q3JpbWUlMkMlMjBzcGFjZSUyMCUyNiUyMGVudmlyb25tZW50JTJDQ3JpbWUlMjAlMjYlMjBzYWZldHklMjBwZXJjZXB0aW9ucw==" data-listing-file-modified-sort="1797242140669" data-listing-reading-time-sort="1" data-listing-word-count-sort="127" data-listing-year-sort="2025">
     <span class="listing-title lead">Comparing Safety Perceptions and Active Mobility in Two Urban Settings: A Case Study</span><br>
     <span class="listing-author">Laura Vozmediano, Mikel Subiza-Pérez, César San Juan, Alex Trinidad</span><br>
     <span class="listing-publication fst-italic">Security Journal</span>
@@ -659,7 +681,7 @@ window.Quarto = {
     </div>
   </li>
 
-  <li data-index="9" data-categories="Q3JpbWUlMjAlMjYlMjBzYWZldHklMjBwZXJjZXB0aW9ucyUyQ09wZW4lMjBzY2llbmNlJTIwJTI2JTIwcmVzZWFyY2glMjBtZXRob2Rz" data-listing-file-modified-sort="1797242140678" data-listing-reading-time-sort="1" data-listing-word-count-sort="148" data-listing-year-sort="2025">
+  <li data-index="10" data-categories="Q3JpbWUlMjAlMjYlMjBzYWZldHklMjBwZXJjZXB0aW9ucyUyQ09wZW4lMjBzY2llbmNlJTIwJTI2JTIwcmVzZWFyY2glMjBtZXRob2Rz" data-listing-file-modified-sort="1797242140678" data-listing-reading-time-sort="1" data-listing-word-count-sort="148" data-listing-year-sort="2025">
     <span class="listing-title lead">A Bounding Approach to Age–Period–Cohort Analysis: A Demonstration Using Public Crime Concerns in Germany</span><br>
     <span class="listing-author">Gordey Yastrebov, Alex Trinidad, Thomas Leopold</span><br>
     <span class="listing-publication fst-italic">Journal of Quantitative Criminology</span>
@@ -677,7 +699,7 @@ window.Quarto = {
     </div>
   </li>
 
-  <li data-index="10" data-categories="UHN5Y2hvbG9neSUyMCUyNiUyMGJlaGF2aW91ciUyQ1ZpY3RpbWlzYXRpb24lMjAlMjYlMjBmb3JlbnNpYyUyMHBzeWNob2xvZ3klMkNPcGVuJTIwc2NpZW5jZSUyMCUyNiUyMHJlc2VhcmNoJTIwbWV0aG9kcw==" data-listing-file-modified-sort="1797242140679" data-listing-reading-time-sort="2" data-listing-word-count-sort="216" data-listing-year-sort="2025">
+  <li data-index="11" data-categories="UHN5Y2hvbG9neSUyMCUyNiUyMGJlaGF2aW91ciUyQ1ZpY3RpbWlzYXRpb24lMjAlMjYlMjBmb3JlbnNpYyUyMHBzeWNob2xvZ3klMkNPcGVuJTIwc2NpZW5jZSUyMCUyNiUyMHJlc2VhcmNoJTIwbWV0aG9kcw==" data-listing-file-modified-sort="1797242140679" data-listing-reading-time-sort="2" data-listing-word-count-sort="216" data-listing-year-sort="2025">
     <span class="listing-title lead">PTSD Prevalence in US Prisons: A Systematic Review and Meta-Analysis.</span><br>
     <span class="listing-author">Laura Young, Alex Trinidad, Maite Azabal-Gallego</span><br>
     <span class="listing-publication fst-italic">The European Journal of Psychology Applied to Legal Context</span>
@@ -693,7 +715,7 @@ window.Quarto = {
     </div>
   </li>
 
-  <li data-index="11" data-categories="Q3JpbWUlMkMlMjBzcGFjZSUyMCUyNiUyMGVudmlyb25tZW50JTJDVmljdGltaXNhdGlvbiUyMCUyNiUyMGZvcmVuc2ljJTIwcHN5Y2hvbG9neQ==" data-listing-file-modified-sort="1797242140631" data-listing-reading-time-sort="1" data-listing-word-count-sort="146" data-listing-year-sort="2024">
+  <li data-index="12" data-categories="Q3JpbWUlMkMlMjBzcGFjZSUyMCUyNiUyMGVudmlyb25tZW50JTJDVmljdGltaXNhdGlvbiUyMCUyNiUyMGZvcmVuc2ljJTIwcHN5Y2hvbG9neQ==" data-listing-file-modified-sort="1797242140631" data-listing-reading-time-sort="1" data-listing-word-count-sort="146" data-listing-year-sort="2024">
     <span class="listing-title lead">Theft Victimization in Urban Settings: Comparison of Tourist and Resident Case Profiles</span><br>
     <span class="listing-author">Nerea Mareteache, Alex Trinidad</span><br>
     <span class="listing-publication fst-italic">Crime &amp; Delinquency</span>
@@ -711,7 +733,7 @@ window.Quarto = {
     </div>
   </li>
 
-  <li data-index="12" data-categories="Q3JpbWUlMkMlMjBzcGFjZSUyMCUyNiUyMGVudmlyb25tZW50JTJDWW91dGglMjAlMjYlMjBkZWxpbnF1ZW5jeQ==" data-listing-file-modified-sort="1797242140667" data-listing-reading-time-sort="1" data-listing-word-count-sort="174" data-listing-year-sort="2022">
+  <li data-index="13" data-categories="Q3JpbWUlMkMlMjBzcGFjZSUyMCUyNiUyMGVudmlyb25tZW50JTJDWW91dGglMjAlMjYlMjBkZWxpbnF1ZW5jeQ==" data-listing-file-modified-sort="1797242140667" data-listing-reading-time-sort="1" data-listing-word-count-sort="174" data-listing-year-sort="2022">
     <span class="listing-title lead">Environmental Conditions Associated With Youth Delinquency Events: A Temporal, Meteorological, and Contextual Perspective</span><br>
     <span class="listing-author">Alex Trinidad, César San Juan, Laura Vozmediano</span><br>
     <span class="listing-publication fst-italic">Environment and Behavior</span>
@@ -727,7 +749,7 @@ window.Quarto = {
     </div>
   </li>
 
-  <li data-index="13" data-categories="Q3JpbWUlMkMlMjBzcGFjZSUyMCUyNiUyMGVudmlyb25tZW50JTJDWW91dGglMjAlMjYlMjBkZWxpbnF1ZW5jeQ==" data-listing-file-modified-sort="1797242140666" data-listing-reading-time-sort="1" data-listing-word-count-sort="151" data-listing-year-sort="2021">
+  <li data-index="14" data-categories="Q3JpbWUlMkMlMjBzcGFjZSUyMCUyNiUyMGVudmlyb25tZW50JTJDWW91dGglMjAlMjYlMjBkZWxpbnF1ZW5jeQ==" data-listing-file-modified-sort="1797242140666" data-listing-reading-time-sort="1" data-listing-word-count-sort="151" data-listing-year-sort="2021">
     <span class="listing-title lead">Taking a Walk on the Wild Side”: Exploring Residence-to-Crime in Juveniles</span><br>
     <span class="listing-author">Alex Trinidad, Laura Vozmediano, Estefanía Ocáriz, César San Juan</span><br>
     <span class="listing-publication fst-italic">Crime &amp; Delinquency</span>
@@ -741,7 +763,7 @@ window.Quarto = {
     </div>
   </li>
 
-  <li data-index="14" data-categories="Q3JpbWUlMkMlMjBzcGFjZSUyMCUyNiUyMGVudmlyb25tZW50JTJDWW91dGglMjAlMjYlMjBkZWxpbnF1ZW5jeQ==" data-listing-file-modified-sort="1797242140663" data-listing-reading-time-sort="1" data-listing-word-count-sort="173" data-listing-year-sort="2019">
+  <li data-index="15" data-categories="Q3JpbWUlMkMlMjBzcGFjZSUyMCUyNiUyMGVudmlyb25tZW50JTJDWW91dGglMjAlMjYlMjBkZWxpbnF1ZW5jeQ==" data-listing-file-modified-sort="1797242140663" data-listing-reading-time-sort="1" data-listing-word-count-sort="173" data-listing-year-sort="2019">
     <span class="listing-title lead">“Jumping at the opportunity”: The role of situational and opportunity factors in juvenile delinquency in Southern Europe</span><br>
     <span class="listing-author">Alex Trinidad, Laura Vozmediano, César San Juan</span><br>
     <span class="listing-publication fst-italic">International Journal of Law, Crime and Justice</span>
@@ -755,7 +777,7 @@ window.Quarto = {
     </div>
   </li>
 
-  <li data-index="15" data-categories="Q3JpbWUlMkMlMjBzcGFjZSUyMCUyNiUyMGVudmlyb25tZW50JTJDWW91dGglMjAlMjYlMjBkZWxpbnF1ZW5jeQ==" data-listing-file-modified-sort="1797242140665" data-listing-reading-time-sort="2" data-listing-word-count-sort="209" data-listing-year-sort="2019">
+  <li data-index="16" data-categories="Q3JpbWUlMkMlMjBzcGFjZSUyMCUyNiUyMGVudmlyb25tZW50JTJDWW91dGglMjAlMjYlMjBkZWxpbnF1ZW5jeQ==" data-listing-file-modified-sort="1797242140665" data-listing-reading-time-sort="2" data-listing-word-count-sort="209" data-listing-year-sort="2019">
     <span class="listing-title lead">Scenarios of juvenile delinquency in the urban sphere: a situational perspective</span><br>
     <span class="listing-author">Alex Trinidad, César San Juan, Laura Vozmediano</span><br>
     <span class="listing-publication fst-italic">Revista Criminalidad</span>
@@ -769,7 +791,7 @@ window.Quarto = {
     </div>
   </li>
 
-  <li data-index="16" data-categories="Q3JpbWUlMkMlMjBzcGFjZSUyMCUyNiUyMGVudmlyb25tZW50JTJDWW91dGglMjAlMjYlMjBkZWxpbnF1ZW5jeSUyQ09wZW4lMjBzY2llbmNlJTIwJTI2JTIwcmVzZWFyY2glMjBtZXRob2Rz" data-listing-file-modified-sort="1797242140655" data-listing-reading-time-sort="2" data-listing-word-count-sort="215" data-listing-year-sort="2018">
+  <li data-index="17" data-categories="Q3JpbWUlMkMlMjBzcGFjZSUyMCUyNiUyMGVudmlyb25tZW50JTJDWW91dGglMjAlMjYlMjBkZWxpbnF1ZW5jeSUyQ09wZW4lMjBzY2llbmNlJTIwJTI2JTIwcmVzZWFyY2glMjBtZXRob2Rz" data-listing-file-modified-sort="1797242140655" data-listing-reading-time-sort="2" data-listing-word-count-sort="215" data-listing-year-sort="2018">
     <span class="listing-title lead">Environmental factors in juvenile delinquency: A systematic review of the situational perspectives’ literature</span><br>
     <span class="listing-author">Alex Trinidad, Laura Vozmediano, César San Juan</span><br>
     <span class="listing-publication fst-italic">Crime Psychology Review</span>
@@ -783,7 +805,7 @@ window.Quarto = {
     </div>
   </li>
 
-  <li data-index="17" data-categories="WW91dGglMjAlMjYlMjBkZWxpbnF1ZW5jeSUyQ09wZW4lMjBzY2llbmNlJTIwJTI2JTIwcmVzZWFyY2glMjBtZXRob2Rz" data-listing-file-modified-sort="1797242140636" data-listing-reading-time-sort="1" data-listing-word-count-sort="189" data-listing-year-sort="2014">
+  <li data-index="18" data-categories="WW91dGglMjAlMjYlMjBkZWxpbnF1ZW5jeSUyQ09wZW4lMjBzY2llbmNlJTIwJTI2JTIwcmVzZWFyY2glMjBtZXRob2Rz" data-listing-file-modified-sort="1797242140636" data-listing-reading-time-sort="1" data-listing-word-count-sort="189" data-listing-year-sort="2014">
     <span class="listing-title lead">Las infracciones juveniles en la Comunidad Autónoma del País Vasco. Análisis de las estadísticas oficiales (2007-2012)</span><br>
     <span class="listing-author">Alex Trinidad, Estefanía Ocáriz</span><br>
     <span class="listing-publication fst-italic">International E-Journal of Criminal Sciences</span>
