@@ -63,8 +63,7 @@ website:
 
 format:
   html:
-    theme: 
-      - html/ath.scss
+    theme: cosmo
     grid: 
       body-width: 900px
     toc: false
