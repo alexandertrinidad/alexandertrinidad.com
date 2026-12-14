@@ -1,0 +1,32 @@
+---
+title: 'Open science in European criminology: The end of the beginning?'
+author:
+- name: Christof Nägel
+- name: Alexander Trinidad
+  orcid: 0000-0002-0762-5367
+year: 2026
+publication: European Journal of Criminology
+publication-group: other
+categories:
+- Open science & research methods
+doi: https://doi.org/10.1177/14773708261507588
+open-access: false
+publication-kind: Special issue introduction
+abstract-link: Citation & summary
+date: '2026-12-06'
+final-version: "https://doi.org/10.1177/14773708261507588"
+publication-keywords:
+- open science
+- meta-science
+- criminology
+---
+
+## Citation (APA 7)
+
+> Nägel, C., & Trinidad, A. (2026). Open science in European criminology: The end of the beginning? *European Journal of Criminology*. Advance online publication. https://doi.org/10.1177/14773708261507588
+
+## Research summary
+
+An introduction to the special issue on open science and open data in European criminological research.
+
+[Read the published version](https://doi.org/10.1177/14773708261507588)
