@@ -13,7 +13,7 @@ listing:
     sort-ui: true
     filter-ui: true
     categories: true
-    page-size: 3
+    page-size: 5
   - id: peer-reviewed
     contents:
       - publications/articles/*.qmd
@@ -27,7 +27,7 @@ listing:
     sort-ui: true
     filter-ui: true
     categories: true
-    page-size: 5
+    page-size: 8
   - id: other-publications
     contents:
       - publications/other/*.qmd
