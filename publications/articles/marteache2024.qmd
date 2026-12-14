@@ -17,9 +17,16 @@ publication: "Crime & Delinquency"
 # postprint: "https://osf.io/as9u7_v1"
 toc: false
 categories:
-  - tourism
-  - victimization
-  - article
+- Crime, space & environment
+- Victimisation & forensic psychology
+final-version: "https://doi.org/10.1177/00111287231163100"
+postprint: "https://osf.io/as9u7_v1"
+materials: "https://osf.io/2zts4/"
+doi: "https://doi.org/10.1177/00111287231163100"
+publication-keywords:
+- tourism
+- victimization
+- article
 ---
 
 
