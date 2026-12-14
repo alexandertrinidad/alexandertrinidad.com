@@ -20,8 +20,11 @@ year: "2025"
 # postprint: "https://osf.io/as9u7_v1"
 toc: false
 categories:
-  - tourism
-  - victimization
-  - crime patterns
-  - working paper
+- Crime, space & environment
+- Victimisation & forensic psychology
+publication-keywords:
+- tourism
+- victimization
+- crime patterns
+- working paper
 ---
