@@ -1,11 +1,22 @@
 ---
 title: Towards a predictive model of reporting delay in child sexual abuse
 author:
-- name: Blanca Cea
-- name: Álvaro Montes
-- name: Alexander Trinidad
-  orcid: 0000-0002-0762-5367
-- name: Ramón Arce
+  - name: Blanca Cea
+    orcid: 0000-0001-9905-2780
+    affiliations:
+      - name: University of Santiago de Compostela, Spain
+  - name: Álvaro Montes
+    orcid: 0000-0003-4370-4465
+    affiliations:
+      - name: University of Santiago de Compostela, Spain
+  - name: Alexander Trinidad
+    orcid: 0000-0002-0762-5367
+    affiliations:
+      - name: University of Cologne, Germany
+  - name: Ramón Arce
+    orcid: 0000-0002-5622-3022
+    affiliations:
+      - name: University of Santiago de Compostela, Spain
 year: 2027
 publication: International Journal of Law, Crime and Justice
 publication-group: peer-reviewed
