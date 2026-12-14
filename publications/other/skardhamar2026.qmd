@@ -1,0 +1,34 @@
+---
+title: Criminology is lagging behind
+author:
+- name: Torbjørn Skardhamar
+- name: Asier Moneva
+- name: Alexander Trinidad
+  orcid: 0000-0002-0762-5367
+- name: Isabelle van der Vegt
+- name: Jakob Demant
+year: 2026
+publication: Criminology in Europe — Newsletter of the European Society of Criminology (2025/3)
+publication-group: other
+categories:
+- Open science & research methods
+final-version: https://escnewsletter.org/archive/criminology-is-lagging-behind
+open-access: true
+publication-kind: Newsletter
+abstract-link: Citation & summary
+date: '2026-01-28'
+publication-keywords:
+- open science
+- meta-science
+- criminology
+---
+
+## Citation (APA 7)
+
+> Skardhamar, T., Moneva, A., Trinidad, A., van der Vegt, I., & Demant, J. (2026, January 28). Criminology is lagging behind. *Criminology in Europe*, issue 2025/3. https://escnewsletter.org/archive/criminology-is-lagging-behind
+
+## Research summary
+
+The authors discuss transparency, preregistration and reproducibility in criminological research, and outline practical steps for improving open science practices in the discipline.
+
+[Read the published version](https://escnewsletter.org/archive/criminology-is-lagging-behind)
