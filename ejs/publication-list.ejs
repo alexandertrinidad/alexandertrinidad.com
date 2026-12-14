@@ -1,0 +1,55 @@
+```{=html}
+<%
+const str = v => typeof v === 'string' ? v.trim() : '';
+const url = v => {
+  const s = str(v);
+  return /^10\.\d{4,9}\//.test(s) ? 'https://doi.org/' + s : /^(https?:\/\/|\/[^/]|\.\.?\/)/i.test(s) ? s : '';
+};
+const first = (...values) => values.map(url).find(Boolean) || '';
+const yes = v => v === true || /^(true|yes)$/i.test(str(v));
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const authors = a => Array.isArray(a) ? a.map(x => typeof x === 'string' ? x : x.name && (typeof x.name === 'string' ? x.name : [x.name.given, x.name.family].filter(Boolean).join(' '))).filter(Boolean).join(', ') : a || '';
+%>
+<ul class="list pub-resource-list">
+<% for (const item of items) {
+  const links = [item.links, item['other-links'], item['format-links']].flatMap(v => Array.isArray(v) ? v : []);
+  const label = l => str(l && (l.text || l.name || l.label || l.title));
+  const link = re => links.find(l => l && re.test(label(l)) && first(l.href, l.url));
+  const href = l => l ? first(l.href, l.url) : '';
+  const isWorking = item['publication-group'] === 'working-paper' || String(item.path || '').includes('working-papers/') && item['publication-group'] !== 'peer-reviewed';
+  const finalLink = link(/final version|published version|version of record|publisher|^doi$/i);
+  const final = isWorking ? '' : first(item['final-version'], item.doi, item.citation && item.citation.doi, href(finalLink));
+  const finalOpen = item['open-access'] !== false && (yes(item['open-access']) || yes(item['final-open-access']) || /open access/i.test(label(finalLink)));
+  const preprint = first(item.preprint, href(link(/preprint/i)), isWorking ? item.doi : '', isWorking ? item.citation && item.citation.doi : '');
+  const resources = [
+    [final, 'Final version', finalOpen ? 'unlock' : 'box-arrow-up-right', finalOpen],
+    [first(item['green-version'], item['accepted-manuscript'], item.postprint, href(link(/green version|green open access|accepted manuscript|postprint/i))), 'Accepted manuscript', 'unlock', true],
+    [preprint, 'Preprint', 'unlock', true],
+    [first(item.pdf, href(link(/^pdf$/i))), 'PDF', 'file-earmark-pdf', false],
+    [first(item.materials, href(link(/materials|replication package|supplement/i))), 'Materials', 'folder2-open', false],
+    [first(item.data, href(link(/^data(set)?$/i))), 'Data', 'database', false],
+    [first(item.code, href(link(/^code$|analysis code|scripts/i))), 'Code', 'code-slash', false],
+    [first(item.preregistration, href(link(/preregistration|pre-registration/i))), 'Preregistration', 'clipboard-check', false]
+  ];
+  const seen = new Set();
+  const year = item.year || '';
+%>
+  <li <%= metadataAttrs(item) %>>
+    <span class="listing-title lead"><%= esc(item.title) %></span><br />
+    <span class="listing-author"><%= esc(authors(item.author)) %></span><br />
+    <span class="listing-publication fst-italic"><%= esc(item.publication || '') %></span>
+    <span class="listing-year"><%= year ? '(' + esc(year) + ')' : '' %></span>
+    <% if (item['publication-kind']) { %><span class="pub-kind"> · <%= esc(item['publication-kind']) %></span><% } %>
+    <div class="pub-actions">
+    <% for (const [target, text, icon, isOpen] of resources) {
+      if (!target || seen.has(target)) continue;
+      seen.add(target);
+    %>
+      <a href="<%= esc(target) %>" class="btn btn-sm pub-resource<%= isOpen ? ' pub-resource-open' : '' %>" target="_blank" rel="noopener noreferrer" title="<%= isOpen ? 'Open access: ' + text : text === 'Final version' ? 'Published version; access may be restricted' : text %>"><i class="bi bi-<%= icon %>" aria-hidden="true"></i> <%= text %></a>
+    <% } %>
+      <a class="pub-abstract" href="<%= esc(item.path) %>"><%= esc(item['abstract-link'] || 'Abstract & citation') %></a>
+    </div>
+  </li>
+<% } %>
+</ul>
+```
