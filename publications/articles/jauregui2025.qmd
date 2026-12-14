@@ -21,9 +21,16 @@ publication: "Violence Against Women"
 # preprint: "https://doi.org/10.31235/osf.io/ztrkj"
 toc: false
 categories:
-  - crime perceptions
-  - CPTED
-  - mixed methods 
+- Crime, space & environment
+- Crime & safety perceptions
+final-version: "https://doi.org/10.1177/10778012251362225"
+pdf: "https://www.alexandertrinidad.com/files/jauregui_2025_w_foc_donost_mix_met.pdf"
+materials: "https://osf.io/dxef2/"
+doi: "https://doi.org/10.1177/10778012251362225"
+publication-keywords:
+- crime perceptions
+- CPTED
+- mixed methods
 ---
 
 [![](https://img.shields.io/badge/Final_Version-Published_Version-blue)](https://doi.org/10.1177/10778012251362225) [![](https://img.shields.io/badge/PDF-Green Open Acccess-darkgreen)](/files/jauregui_2025_w_foc_donost_mix_met.pdf) [![](https://img.shields.io/badge/Documents-Supplementary_Materials-darkred)](https://osf.io/dxef2/)
