@@ -21,10 +21,15 @@ publication: "Revista Criminalidad"
 # pdf: http://www.scielo.org.co/pdf/crim/v61n2/1794-3108-crim-61-02-00009.pdf 
 toc: false
 categories:
-  - juvenile delinquency
-  - geometry of crime
-  - crime patterns
-  - article
+- Crime, space & environment
+- Youth & delinquency
+final-version: "http://www.scielo.org.co/pdf/crim/v61n2/1794-3108-crim-61-02-00009.pdf"
+doi: "https://doi.org/10.47741/17943108.55"
+publication-keywords:
+- juvenile delinquency
+- geometry of crime
+- crime patterns
+- article
 ---
 
 
