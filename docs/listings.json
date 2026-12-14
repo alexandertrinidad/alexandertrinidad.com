@@ -2,23 +2,28 @@
   {
     "listing": "/publications.html",
     "items": [
+      "/publications/working-papers/trinidad2025_marteache.html",
+      "/publications/articles/cea2027.html",
       "/publications/articles/Aczel2025.html",
-      "/publications/articles/yastrebov2025.html",
-      "/publications/articles/vozmediano2025.html",
+      "/publications/articles/azabal2026.html",
+      "/publications/articles/jauregui2026.html",
+      "/publications/articles/pinasanchez2026.html",
       "/publications/articles/cea2025.html",
-      "/publications/articles/trinidad2025.html",
-      "/publications/articles/young2025.html",
       "/publications/articles/jauregui2025.html",
-      "/publications/articles/naegel2024.html",
+      "/publications/articles/trinidad2025.html",
+      "/publications/articles/vozmediano2025.html",
+      "/publications/articles/yastrebov2025.html",
+      "/publications/articles/young2025.html",
       "/publications/articles/marteache2024.html",
       "/publications/articles/trinidad2022.html",
       "/publications/articles/trinidad2021.html",
-      "/publications/articles/trinidad2019_2.html",
       "/publications/articles/trinidad2019.html",
+      "/publications/articles/trinidad2019_2.html",
       "/publications/articles/trinidad2018.html",
       "/publications/articles/trinidad2014.html",
-      "/publications/working-papers/trinidad2025_marteache.html",
-      "/publications/working-papers/trinidad2025.html"
+      "/publications/other/naegel2026.html",
+      "/publications/other/skardhamar2026.html",
+      "/publications/articles/naegel2024.html"
     ]
   }
 ]
