@@ -20,10 +20,15 @@ publication: "International Journal of Law, Crime and Justice"
 # doi: "https://doi.org/10.1016/j.ijlcj.2019.100347"
 toc: false
 categories:
-  - juvenile delinquency
-  - geometry of crime
-  - crime patterns
-  - article
+- Crime, space & environment
+- Youth & delinquency
+final-version: "https://doi.org/10.1016/j.ijlcj.2019.100347"
+doi: "https://doi.org/10.1016/j.ijlcj.2019.100347"
+publication-keywords:
+- juvenile delinquency
+- geometry of crime
+- crime patterns
+- article
 ---
 
 [![](https://img.shields.io/badge/Final_Version-Published_Version-blue)](https://doi.org/10.1016/j.ijlcj.2019.100347)
