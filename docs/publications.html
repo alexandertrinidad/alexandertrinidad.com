@@ -272,110 +272,10 @@ window.Quarto = {
 </header>
 
 
-<section id="working-papers" class="level2">
-<h2 class="anchored" data-anchor-id="working-papers">Working Papers</h2>
-<div id="listing-working-papers" class="quarto-listing quarto-listing-container-custom">
-<div class="listing-actions-group">
-   <div class="input-group input-group-sm quarto-listing-sort">
-    <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
-    <select id="listing-working-papers-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-working-papers'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
-      <option value="" disabled="" selected="" hidden="">Order By</option>
-      <option value="index" data-direction="asc">Default</option>
-      <option value="listing-project" data-direction="asc">
-        project
-      </option>
-      <option value="listing-website" data-direction="asc">
-        website
-      </option>
-      <option value="listing-format" data-direction="asc">
-        format
-      </option>
-      <option value="listing-engines" data-direction="asc">
-        engines
-      </option>
-      <option value="listing-language" data-direction="asc">
-        language
-      </option>
-      <option value="listing-title" data-direction="asc">
-        Title
-      </option>
-      <option value="listing-type" data-direction="asc">
-        type
-      </option>
-      <option value="listing-author" data-direction="asc">
-        Author
-      </option>
-      <option value="listing-year-sort" data-direction="asc">
-        year (Low to High)
-      </option>
-      <option value="listing-year-sort" data-direction="desc">
-        year (High to Low)
-      </option>
-      <option value="listing-toc" data-direction="asc">
-        toc
-      </option>
-      <option value="listing-categories" data-direction="asc">
-        Categories
-      </option>
-      <option value="listing-publication-keywords" data-direction="asc">
-        publication-keywords
-      </option>
-      <option value="listing-path" data-direction="asc">
-        path
-      </option>
-      <option value="listing-outputHref" data-direction="asc">
-        outputHref
-      </option>
-      <option value="listing-description" data-direction="asc">
-        Description
-      </option>
-      <option value="listing-filename" data-direction="asc">
-        File Name
-      </option>
-      <option value="listing-file-modified-sort" data-direction="asc">
-        Modified - Oldest
-      </option>
-      <option value="listing-file-modified-sort" data-direction="desc">
-        Modified - Newest
-      </option>
-      <option value="listing-reading-time-sort" data-direction="asc">
-        Reading Time (Low to High)
-      </option>
-      <option value="listing-reading-time-sort" data-direction="desc">
-        Reading Time (High to Low)
-      </option>
-      <option value="listing-word-count-sort" data-direction="asc">
-        Word Count (Low to High)
-      </option>
-      <option value="listing-word-count-sort" data-direction="desc">
-        Word Count (High to Low)
-      </option>
-    </select>
-  </div>
-    <div class="input-group input-group-sm quarto-listing-filter">
-      <span class="input-group-text"><i class="bi bi-search"></i></span>
-      <input type="text" class="search form-control" placeholder="Filter">
-    </div>
-</div>
+<!--## Working Papers
 
-<ul class="list pub-resource-list">
-
-  <li data-index="0" data-categories="Q3JpbWUlMkMlMjBzcGFjZSUyMCUyNiUyMGVudmlyb25tZW50JTJDVmljdGltaXNhdGlvbiUyMCUyNiUyMGZvcmVuc2ljJTIwcHN5Y2hvbG9neQ==" data-listing-file-modified-sort="1797246115403" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-year-sort="2025">
-    <span class="listing-title lead">Examining Temporal and Spatial Dynamics of Tourist and Resident Robberies: A Comparative Analysis</span><br>
-    <span class="listing-author">Alex Trinidad, Nerea Mareteache, Juanjo Medina</span><br>
-    <span class="listing-publication fst-italic"></span>
-    <span class="listing-year">(2025)</span>
-    
-    <div class="pub-actions">
-    
-      <a class="pub-abstract" href="./publications/working-papers/trinidad2025_marteache.html">Abstract &amp; citation</a>
-    </div>
-  </li>
-
-</ul>
-<div class="listing-no-matching d-none">No matching items</div>
-</div>
-</section>
+::: {#working-papers}
+:::-->
 <section id="peer-reviewed-publications" class="level2">
 <h2 class="anchored" data-anchor-id="peer-reviewed-publications">Peer-reviewed Publications</h2>
 <div id="listing-peer-reviewed" class="quarto-listing quarto-listing-container-custom">
@@ -999,7 +899,107 @@ window.Quarto = {
 
 </section>
 
-</main> <!-- /main -->
+<div class="quarto-listing quarto-listing-container-custom" id="listing-working-papers">
+<div class="listing-actions-group">
+   <div class="input-group input-group-sm quarto-listing-sort">
+    <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
+    <select id="listing-working-papers-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-working-papers'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
+      <option value="" disabled="" selected="" hidden="">Order By</option>
+      <option value="index" data-direction="asc">Default</option>
+      <option value="listing-project" data-direction="asc">
+        project
+      </option>
+      <option value="listing-website" data-direction="asc">
+        website
+      </option>
+      <option value="listing-format" data-direction="asc">
+        format
+      </option>
+      <option value="listing-engines" data-direction="asc">
+        engines
+      </option>
+      <option value="listing-language" data-direction="asc">
+        language
+      </option>
+      <option value="listing-title" data-direction="asc">
+        Title
+      </option>
+      <option value="listing-type" data-direction="asc">
+        type
+      </option>
+      <option value="listing-author" data-direction="asc">
+        Author
+      </option>
+      <option value="listing-year-sort" data-direction="asc">
+        year (Low to High)
+      </option>
+      <option value="listing-year-sort" data-direction="desc">
+        year (High to Low)
+      </option>
+      <option value="listing-toc" data-direction="asc">
+        toc
+      </option>
+      <option value="listing-categories" data-direction="asc">
+        Categories
+      </option>
+      <option value="listing-publication-keywords" data-direction="asc">
+        publication-keywords
+      </option>
+      <option value="listing-path" data-direction="asc">
+        path
+      </option>
+      <option value="listing-outputHref" data-direction="asc">
+        outputHref
+      </option>
+      <option value="listing-description" data-direction="asc">
+        Description
+      </option>
+      <option value="listing-filename" data-direction="asc">
+        File Name
+      </option>
+      <option value="listing-file-modified-sort" data-direction="asc">
+        Modified - Oldest
+      </option>
+      <option value="listing-file-modified-sort" data-direction="desc">
+        Modified - Newest
+      </option>
+      <option value="listing-reading-time-sort" data-direction="asc">
+        Reading Time (Low to High)
+      </option>
+      <option value="listing-reading-time-sort" data-direction="desc">
+        Reading Time (High to Low)
+      </option>
+      <option value="listing-word-count-sort" data-direction="asc">
+        Word Count (Low to High)
+      </option>
+      <option value="listing-word-count-sort" data-direction="desc">
+        Word Count (High to Low)
+      </option>
+    </select>
+  </div>
+    <div class="input-group input-group-sm quarto-listing-filter">
+      <span class="input-group-text"><i class="bi bi-search"></i></span>
+      <input type="text" class="search form-control" placeholder="Filter">
+    </div>
+</div>
+
+<ul class="list pub-resource-list">
+
+  <li data-index="0" data-categories="Q3JpbWUlMkMlMjBzcGFjZSUyMCUyNiUyMGVudmlyb25tZW50JTJDVmljdGltaXNhdGlvbiUyMCUyNiUyMGZvcmVuc2ljJTIwcHN5Y2hvbG9neQ==" data-listing-file-modified-sort="1797246115403" data-listing-reading-time-sort="1" data-listing-word-count-sort="1" data-listing-year-sort="2025">
+    <span class="listing-title lead">Examining Temporal and Spatial Dynamics of Tourist and Resident Robberies: A Comparative Analysis</span><br>
+    <span class="listing-author">Alex Trinidad, Nerea Mareteache, Juanjo Medina</span><br>
+    <span class="listing-publication fst-italic"></span>
+    <span class="listing-year">(2025)</span>
+    
+    <div class="pub-actions">
+    
+      <a class="pub-abstract" href="./publications/working-papers/trinidad2025_marteache.html">Abstract &amp; citation</a>
+    </div>
+  </li>
+
+</ul>
+<div class="listing-no-matching d-none">No matching items</div>
+</div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
