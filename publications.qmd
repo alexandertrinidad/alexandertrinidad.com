@@ -1,51 +1,58 @@
 ---
-pagetitle: "Publications"
-toc: false
+title: "Publications"
+css: html/publication-list.css
 listing:
-  - id: articles
-    contents: "publications/articles/**.qmd"
-    template: ./ejs/article.ejs
-    categories: true
-    sort:
-      - "year desc"
-      - "title"
-    sort-ui: [title,author,publication,year]
-    filter-ui: [title,author,publication,year]
-    page-size: 10
-    field-display-names:
-      publication: "Publication"
-      year: "Year"
-
   - id: working-papers
-    contents: "publications/working-papers/**.qmd"
-    template: ./ejs/article.ejs
+    contents: publications/working-papers/*.qmd
+    exclude:
+      publication-group: peer-reviewed
+    template: ./ejs/publication-list.ejs
+    sort: "year desc"
+    field-types:
+      year: number
+    sort-ui: true
+    filter-ui: true
     categories: true
-    sort:
-      - "year desc"
-      - "title"
-    sort-ui: [title,author,publication,year]
-    filter-ui: [title,author,publication,year]
-    page-size: 10
-    field-display-names:
-      publication: "Publication"
-      year: "Year"
+    page-size: 3
+  - id: peer-reviewed
+    contents:
+      - publications/articles/*.qmd
+      - publications/working-papers/trinidad2025.qmd
+    exclude:
+      title: "Open Science und Open Data in der Kriminologie*"
+    template: ./ejs/publication-list.ejs
+    sort: "year desc"
+    field-types:
+      year: number
+    sort-ui: true
+    filter-ui: true
+    categories: true
+    page-size: 5
+  - id: other-publications
+    contents:
+      - publications/other/*.qmd
+      - publications/articles/naegel2024.qmd
+    template: ./ejs/publication-list.ejs
+    sort: "year desc"
+    field-types:
+      year: number
+    sort-ui: true
+    filter-ui: true
+    categories: true
+    page-size: 5
 ---
 
-```{=html}
-<nav aria-label="breadcrumb">
-  <ol class="breadcrumb">
-    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-    <li class="breadcrumb-item active" aria-current="page">Publications</li>
-  </ol>
-</nav>
-```
 ## Working Papers
-:::{#working-papers}
+
+::: {#working-papers}
 :::
 
 ## Peer-reviewed Publications
-:::{#articles}
+
+::: {#peer-reviewed}
 :::
 
+## Other Publications
 
-
+::: {#other-publications}
+:::
