@@ -18,8 +18,15 @@ publication: "The European Journal of Psychology Applied to Legal Context"
 # postprint: "https://osf.io/as9u7_v1"
 toc: false
 categories:
-  - meta-analysis
-  - systematic review
+- Psychology & behaviour
+- Victimisation & forensic psychology
+- Open science & research methods
+final-version: "https://journals.copmadrid.org/ejpalc/archivos/1889-1861-ejpalc-17-2-0073.pdf"
+materials: "https://osf.io/tp3ba/"
+doi: "https://doi.org/10.5093/ejpalc2025a7"
+publication-keywords:
+- meta-analysis
+- systematic review
 ---
 
 
