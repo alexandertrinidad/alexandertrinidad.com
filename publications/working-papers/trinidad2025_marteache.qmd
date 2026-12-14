@@ -12,6 +12,7 @@ author:
     affiliation: California State University San Bernardino, USA
   - name: Juanjo Medina
     url: https://www.juanjomedina.com/
+    orcid: 0000-0003-4407-8830
     affiliation: University of Seville, Spain
 year: "2025"
 # publication: "Crime & Delinquency"
