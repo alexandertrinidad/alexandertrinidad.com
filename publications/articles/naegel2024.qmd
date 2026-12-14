@@ -15,9 +15,13 @@ publication: "Kriminologie - Das Online-Journal | Criminology - The Online Journ
 # doi: "https://doi.org/10.18716/ojs/krimoj/2024.4.7"
 toc: false
 categories:
-  - open science
-  - criminology
-  - meta-science
+- Open science & research methods
+final-version: "https://doi.org/10.18716/ojs/krimoj/2024.4.7"
+doi: "https://doi.org/10.18716/ojs/krimoj/2024.4.7"
+publication-keywords:
+- open science
+- criminology
+- meta-science
 ---
 [![](https://img.shields.io/badge/Final_Version-Published_Version_OA-blue)](https://doi.org/10.18716/ojs/krimoj/2024.4.7)
 
